@@ -17,6 +17,6 @@ Download Keycloak-3.3.0.Final Standalone server distribution from the official s
 
 Once we've downloaded the Standalone server distribution, we can unzip and start Keycloak from the terminal:
 
-> `unzip keycloak-8.0.1.Final.zip`
-> `cd keycloak-8.0.1.Final/bin`
-> `./standalone.sh/bat -Djboss.socket.binding.port-offset=100`
+`unzip keycloak-8.0.1.Final.zip
+cd keycloak-8.0.1.Final/bin
+./standalone.sh/bat -Djboss.socket.binding.port-offset=100`
