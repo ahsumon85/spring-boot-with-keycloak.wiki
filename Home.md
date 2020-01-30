@@ -13,7 +13,7 @@ To follow along with this tutorial, you will need:
 * Keycloak 8.0.1
 
 ## Downloading and Installing Keycloak
-Download Keycloak-3.3.0.Final Standalone server distribution from the official source.
+Download [Keycloak-8.0.1.Final Standalone server distribution](https://www.keycloak.org/downloads.html) from the official source.
 
 Once we've downloaded the Standalone server distribution, we can unzip and start Keycloak from the terminal:
 
