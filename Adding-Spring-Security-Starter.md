@@ -56,3 +56,6 @@ Because we've set up the security constraints with Spring Security, we can remov
 Now we'll add this to our application.properties:
 
 `keycloak.principal-attribute=preferred_username`
+
+## Run spring boot with keycloak project
+`http:/localhost:8089/home`
