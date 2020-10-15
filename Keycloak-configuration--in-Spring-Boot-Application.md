@@ -36,9 +36,10 @@ As we recall, we started Keycloak on port 8180, hence the path specified in keyc
 The value we specify in keycloak.resource matches the client we named in the admin console.
 
 Here are security constraints we'll be using:
-
-`keycloak.security-constraints[0].authRoles[0]=user`
-`keycloak.security-constraints[0].securityCollections[0].patterns[0]=/home/*  `               
+```
+keycloak.security-constraints[0].authRoles[0]=user
+keycloak.security-constraints[0].securityCollections[0].patterns[0]=/home/*            
+```
 
 The above security restraints state ensure every request to /home/* will only be authorized if the one requesting it's an authenticated user with the role “user”.   
 
