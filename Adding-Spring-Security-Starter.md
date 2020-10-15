@@ -2,12 +2,13 @@ There is a Keycloak Spring Security Adapter, and it’s already included in our 
 
 ##  Dependency
 To use Spring Security with Spring Boot, we must add this dependency:
-`<dependency>`
-    `<groupId>org.springframework.boot</groupId>`
-    `<artifactId>spring-boot-starter-security</artifactId>`
-    `<version>1.5.3</version>`
-`</dependency>`
-
+```
+<dependency>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-starter-security</artifactId>
+    <version>1.5.3</version>
+</dependency>
+```
 ## Configuration Class
 Keycloak provides a KeycloakWebSecurityConfigurerAdapter as a convenient base class for creating a WebSecurityConfigurer instance, which is convenient because a configuration class extending WebSecurityConfigurerAdapter is needed for any application secured by Spring Security:
 @Configuration
