@@ -25,12 +25,12 @@ After the dependencies XML element, we need to specify dependencyManagement for 
 ```
 ##  Keycloak Configuration
 Here's the basic, mandatory configuration in `application.properties`:
-
-`keycloak.auth-server-url=http://localhost:8180/auth`
-`keycloak.realm=SpringBootKeycloak`
-`keycloak.resource=login-app`
-`keycloak.public-client=true`    
-
+```
+keycloak.auth-server-url=http://localhost:8180/auth
+keycloak.realm=SpringBootKeycloak
+keycloak.resource=login-app
+keycloak.public-client=true   
+```
 As we recall, we started Keycloak on port 8180, hence the path specified in keycloak.auth-server-url. We enter the realm name we created in the Keycloak admin console.
 
 The value we specify in keycloak.resource matches the client we named in the admin console.
