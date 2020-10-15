@@ -3,25 +3,26 @@ The latest Spring Boot Keycloak Starter dependencies can be found on Maven Centr
 The Keycloak Spring Boot adapter capitalizes on Spring Boot’s auto-configuration, so all we need to do is add the Keycloak Spring Boot starter to our project.
 
 Within the dependencies XML element, we need the following to run Keycloak with Spring Boot:
-
-`<dependency>`
-    `<groupId>org.keycloak</groupId>`
-    `<artifactId>keycloak-spring-boot-starter</artifactId>`
-`</dependency>    `   
-
-After the dependencies XML element, we need to specify dependencyManagement for Keycloak:            
-`<dependencyManagement>`
-    `<dependencies>`
-        `<dependency>`
-            `<groupId>org.keycloak.bom</groupId>`
-            `<artifactId>keycloak-adapter-bom</artifactId>`
-            `<version>3.3.0.Final</version>`
-            `<type>pom</type>`
-            `<scope>import</scope>`
-        `</dependency>`
-    `</dependencies>`
-`</dependencyManagement>  ` 
-
+```
+<dependency>
+    <groupId>org.keycloak</groupId>
+    <artifactId>keycloak-spring-boot-starter</artifactId>
+</dependency>
+```
+After the dependencies XML element, we need to specify dependencyManagement for Keycloak:
+```         
+<dependencyManagement>
+    <dependencies>
+        <dependency>
+            <groupId>org.keycloak.bom</groupId>
+            <artifactId>keycloak-adapter-bom</artifactId>
+            <version>3.3.0.Final</version>
+            <type>pom</type>
+            <scope>import</scope>
+        </dependency>
+    </dependencies>
+</dependencyManagement>
+```
 ##  Keycloak Configuration
 Here's the basic, mandatory configuration in `application.properties`:
 
